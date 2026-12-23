@@ -1754,6 +1754,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-airlecsolarinstallations126kwongridsolarsysteminstalledonfamilyproperty-c-0-1-bg"
+            },
+            {
+              "type": "box",
               "cls": "o o-airlecsolarinstallations126kwongridsolarsysteminstalledonfamilyproperty-c-0-1-0-0-0-bg"
             },
             {
@@ -1771,10 +1775,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "box",
-              "cls": "o o-airlecsolarinstallations126kwongridsolarsysteminstalledonfamilyproperty-c-0-1-bg"
             }
           ]
         },
@@ -1791,13 +1791,6 @@
             },
             {
               "type": "image",
-              "cls": "o o-airlecsolarinstallations126kwongridsolarsysteminstalledonfamilyproperty-c-0-2-0-0-0-0-0-0-0-0-0-0-2-0-1-2-0-0-0-0-0",
-              "src": "/assets/055630-neil-3-1280px.jpg",
-              "alt": "Fronius 3 phase inverter installed by Airlec Australia",
-              "href": "/uploads/1/1/5/6/115632835/neil-3-1280px_orig.jpg"
-            },
-            {
-              "type": "image",
               "cls": "o o-airlecsolarinstallations126kwongridsolarsysteminstalledonfamilyproperty-c-0-2-0-0-0-0-0-0-0-0-0-0-2-0-1-0-0-0-0-0-0",
               "src": "/assets/db482b-neil-1-1280px.jpg",
               "alt": "solar system installed on family property in Toowoomba",
@@ -1809,6 +1802,13 @@
               "src": "/assets/b8767f-neil-2-1280px.jpg",
               "alt": "Airlec Australia solar system installation on family farm in Toowoomba",
               "href": "/uploads/1/1/5/6/115632835/neil-2-1280px_orig.jpg"
+            },
+            {
+              "type": "image",
+              "cls": "o o-airlecsolarinstallations126kwongridsolarsysteminstalledonfamilyproperty-c-0-2-0-0-0-0-0-0-0-0-0-0-2-0-1-2-0-0-0-0-0",
+              "src": "/assets/055630-neil-3-1280px.jpg",
+              "alt": "Fronius 3 phase inverter installed by Airlec Australia",
+              "href": "/uploads/1/1/5/6/115632835/neil-3-1280px_orig.jpg"
             },
             {
               "type": "text",
@@ -2320,6 +2320,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-1-bg"
+            },
+            {
+              "type": "box",
               "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-1-0-0-0-bg"
             },
             {
@@ -2337,10 +2341,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "box",
-              "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-1-bg"
             }
           ]
         },
@@ -2348,10 +2348,142 @@
           "cls": "band b-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-1",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-2-0-0-0-0-0-0-0-0-0-0-2-3-0-1-0-0-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-2-0-0-0-0-0-0-0-0-0-2-0-2-bg"
+            },
+            {
               "type": "image",
               "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-2-0-0-0-0-0-0-0-0-0-0-2-0-0-0-0",
               "src": "/assets/0919cf-mcinnerney-1-1280px.jpg",
               "alt": "Solar installation at Mc Innerney Farming by Airlec Australia"
+            },
+            {
+              "type": "text",
+              "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-2-0-0-0-0-0-0-0-0-0-0-2-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "For my part it was great to have Airlec Australia complete my Off Grid Solar Installation and Electrical. I liked the way you and the team get stuck in to the work and there's no mucking around. The quality of your work is faultless and everything is well finished. I feel confident that the equipment you have put in is high quality and will stand the test of time. The system itself is well integrated and seamless. I love that I can weld at full power and it doesn't draw down on the batteries.",
+                      "target": "_self",
+                      "style": "font-style:italic;color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "Mc Innerney Farming",
+                      "target": "_self",
+                      "style": "font-weight:700;font-style:italic;color:rgb(42, 42, 42)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-2-0-0-0-0-0-0-0-0-0-0-2-3-0-1-0-0-0-0-1",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "A 17.6 KW Off Grid Solar System was installed for the client utilising the Selectronic SPMC482-AU Inverter, a Fronius Primo 8.2 KW inverter, Fronius 6 KW inverter, 3 BYD BBox 13.8 KW Battery",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-2-0-0-0-0-0-0-0-0-0-0-2-3-0-1-0-0-0-0-2",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "The Selectronic SPMC482-AU is Australia designed and manufactured for off-grid systems that provides grid back up and grid feed with an integrated generator controller to maximise system efficiency. This product has a 10 year warranty.",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "The Selectronic Certified Fronius Primo 8.2 KW and 6 KW Inverters have been utilised for this design. Selectronic has recently expanded its offering of Selectronic Certified inverters to include the Fronius Primo range. Selectronic and Fronius are aligned in many ways. Not only does the SP PRO integrate seamlessly with Fronius and batteries to give people more choice and flexibility over how their home is powered, but share the foundation of being a family-run company with a commitment to reliability and customer support. With a fully off-grid system, a Fronius Selectronic Certified inverter will integrate seamlessly with the SP PRO via Managed AC Coupling connectivity. A simple plug and play connection to the SP PRO makes installation to a battery system very simple. The inverters have a 10-year warranty.",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "https://www.selectronic.com.au/fronius/",
+                      "href": "https://www.selectronic.com.au/fronius/",
+                      "target": "_blank",
+                      "style": "text-decoration:none;color:rgb(36, 103, 141)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "3 BYD B-Box’s have been chosen to support the off-grid installation. The BYD Lithium Iron Phosphate (LFP) chemistry is recognised as one of the safest Lithium chemistries currently in use. Built with the same battery modules as BYD's Electric Vehicles gives these 'stationary' battery systems the durability of devices designed for motive and high vibration applications and with its High Peak Discharge capability makes them ideal for off-grid applications where surging loads are used. The B-Box can deliver a usable energy ratio of 96%. Using natural convection cooling allows the B-Box to achieve the highest system efficiency as well as enabling operation without the noise of fans or pumps.",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "The Winaico Solar Panels are 310 Watts PERC panels. PERC refers to the Passivated Emitter and Rear Cell Technology that adds a power reflector layer to the panel to reflect unabsorbed light back onto the solar cells, assisting to optimize the sunlight captured to produce power. The panels have a 15 year Manufacturing warranty and a 25 year performance warranty.",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "https://www.winaico.com.au/products/wst-310-m6",
+                      "href": "https://www.winaico.com.au/products/wst-310-m6",
+                      "target": "_blank",
+                      "style": "text-decoration:none;color:rgb(36, 103, 141)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "The off-grid design was coupled with a Kubota Generator D1703 14 KVA as backup to the system",
+                      "target": "_self",
+                      "style": "font-weight:700;color:rgb(42, 42, 42)"
+                    }
+                  ]
+                }
+              ]
             },
             {
               "type": "text",
@@ -2453,153 +2585,6 @@
                   ]
                 }
               ]
-            }
-          ]
-        },
-        {
-          "cls": "band b-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-2",
-          "objects": [
-            {
-              "type": "text",
-              "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-2-0-0-0-0-0-0-0-0-0-0-2-1",
-              "blocks": [
-                {
-                  "tag": "p",
-                  "runs": [
-                    {
-                      "text": "For my part it was great to have Airlec Australia complete my Off Grid Solar Installation and Electrical. I liked the way you and the team get stuck in to the work and there's no mucking around. The quality of your work is faultless and everything is well finished. I feel confident that the equipment you have put in is high quality and will stand the test of time. The system itself is well integrated and seamless. I love that I can weld at full power and it doesn't draw down on the batteries.",
-                      "target": "_self",
-                      "style": "font-style:italic;color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "Mc Innerney Farming",
-                      "target": "_self",
-                      "style": "font-weight:700;font-style:italic;color:rgb(42, 42, 42)"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "cls": "band b-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-3",
-          "objects": [
-            {
-              "type": "box",
-              "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-2-0-0-0-0-0-0-0-0-0-0-2-3-0-1-0-0-bg"
-            },
-            {
-              "type": "text",
-              "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-2-0-0-0-0-0-0-0-0-0-0-2-3-0-1-0-0-0-0-1",
-              "blocks": [
-                {
-                  "tag": "h2",
-                  "runs": [
-                    {
-                      "text": "A 17.6 KW Off Grid Solar System was installed for the client utilising the Selectronic SPMC482-AU Inverter, a Fronius Primo 8.2 KW inverter, Fronius 6 KW inverter, 3 BYD BBox 13.8 KW Battery",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-2-0-0-0-0-0-0-0-0-0-0-2-3-0-1-0-0-0-0-2",
-              "blocks": [
-                {
-                  "tag": "p",
-                  "runs": [
-                    {
-                      "text": "The Selectronic SPMC482-AU is Australia designed and manufactured for off-grid systems that provides grid back up and grid feed with an integrated generator controller to maximise system efficiency. This product has a 10 year warranty.",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "The Selectronic Certified Fronius Primo 8.2 KW and 6 KW Inverters have been utilised for this design. Selectronic has recently expanded its offering of Selectronic Certified inverters to include the Fronius Primo range. Selectronic and Fronius are aligned in many ways. Not only does the SP PRO integrate seamlessly with Fronius and batteries to give people more choice and flexibility over how their home is powered, but share the foundation of being a family-run company with a commitment to reliability and customer support. With a fully off-grid system, a Fronius Selectronic Certified inverter will integrate seamlessly with the SP PRO via Managed AC Coupling connectivity. A simple plug and play connection to the SP PRO makes installation to a battery system very simple. The inverters have a 10-year warranty.",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "https://www.selectronic.com.au/fronius/",
-                      "href": "https://www.selectronic.com.au/fronius/",
-                      "target": "_blank",
-                      "style": "text-decoration:none;color:rgb(36, 103, 141)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "3 BYD B-Box’s have been chosen to support the off-grid installation. The BYD Lithium Iron Phosphate (LFP) chemistry is recognised as one of the safest Lithium chemistries currently in use. Built with the same battery modules as BYD's Electric Vehicles gives these 'stationary' battery systems the durability of devices designed for motive and high vibration applications and with its High Peak Discharge capability makes them ideal for off-grid applications where surging loads are used. The B-Box can deliver a usable energy ratio of 96%. Using natural convection cooling allows the B-Box to achieve the highest system efficiency as well as enabling operation without the noise of fans or pumps.",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "The Winaico Solar Panels are 310 Watts PERC panels. PERC refers to the Passivated Emitter and Rear Cell Technology that adds a power reflector layer to the panel to reflect unabsorbed light back onto the solar cells, assisting to optimize the sunlight captured to produce power. The panels have a 15 year Manufacturing warranty and a 25 year performance warranty.",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "https://www.winaico.com.au/products/wst-310-m6",
-                      "href": "https://www.winaico.com.au/products/wst-310-m6",
-                      "target": "_blank",
-                      "style": "text-decoration:none;color:rgb(36, 103, 141)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "The off-grid design was coupled with a Kubota Generator D1703 14 KVA as backup to the system",
-                      "target": "_self",
-                      "style": "font-weight:700;color:rgb(42, 42, 42)"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "cls": "band b-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-4",
-          "objects": [
-            {
-              "type": "box",
-              "cls": "o o-airlecsolarinstallationsoffgridsolarinstallationmcinnerneyfarming-c-0-2-0-0-0-0-0-0-0-0-0-2-0-2-bg"
             },
             {
               "type": "text",
@@ -2930,6 +2915,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-airlecsolarinstallationsongridsolarsystemforcommercialturffarm-c-0-1-bg"
+            },
+            {
+              "type": "box",
               "cls": "o o-airlecsolarinstallationsongridsolarsystemforcommercialturffarm-c-0-1-0-0-0-bg"
             },
             {
@@ -2947,10 +2936,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "box",
-              "cls": "o o-airlecsolarinstallationsongridsolarsystemforcommercialturffarm-c-0-1-bg"
             }
           ]
         },
@@ -2960,13 +2945,6 @@
             {
               "type": "box",
               "cls": "o o-airlecsolarinstallationsongridsolarsystemforcommercialturffarm-c-0-2-0-0-0-0-0-0-0-0-0-2-0-2-bg"
-            },
-            {
-              "type": "image",
-              "cls": "o o-airlecsolarinstallationsongridsolarsystemforcommercialturffarm-c-0-2-0-0-0-0-0-0-0-0-0-0-2-0-1-2-0-0-0-0-0",
-              "src": "/assets/b86d0b-commercial-turf-farm-1-1280px.jpg",
-              "alt": "Solar Edge Inverter installed by Airlec Australia",
-              "href": "/uploads/1/1/5/6/115632835/commercial-turf-farm-1-1280px_orig.jpg"
             },
             {
               "type": "image",
@@ -2981,6 +2959,13 @@
               "src": "/assets/8a78be-commercial-turf-farm-3-1280px.jpg",
               "alt": "Toowoomba Turf Farm gets On-Grid Solar installed by Airlec Australia",
               "href": "/uploads/1/1/5/6/115632835/commercial-turf-farm-3-1280px_orig.jpg"
+            },
+            {
+              "type": "image",
+              "cls": "o o-airlecsolarinstallationsongridsolarsystemforcommercialturffarm-c-0-2-0-0-0-0-0-0-0-0-0-0-2-0-1-2-0-0-0-0-0",
+              "src": "/assets/b86d0b-commercial-turf-farm-1-1280px.jpg",
+              "alt": "Solar Edge Inverter installed by Airlec Australia",
+              "href": "/uploads/1/1/5/6/115632835/commercial-turf-farm-1-1280px_orig.jpg"
             },
             {
               "type": "text",
@@ -6282,6 +6267,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-1-bg"
+            },
+            {
+              "type": "box",
               "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-1-0-0-0-bg"
             },
             {
@@ -6299,16 +6288,22 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "box",
-              "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-1-bg"
             }
           ]
         },
         {
           "cls": "band b-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-1",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-2-0-0-0-0-0-0-0-0-0-2-0-2-bg"
+            },
+            {
+              "type": "image",
+              "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-2-0-0-0-0-0-0-0-0-0-0-2-1-0-0-0",
+              "src": "/assets/dd3006-pixabay-solar-energy-2157212-1920_orig.jpg",
+              "alt": "solar panels"
+            },
             {
               "type": "text",
               "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-2-0-0-0-0-0-0-0-0-0-0-2-0",
@@ -6320,6 +6315,156 @@
                       "text": "While your solar power installation will generally require little maintenance, it is very important that regular checks are carried out to ensure your system is at it's optimum performance. After all, you had it installed to save money! ",
                       "target": "_self",
                       "style": "color:rgb(42, 42, 42)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-2-0-0-0-0-0-0-0-0-0-0-2-3",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "The most common problem we find when servicing systems is dust and grime build up on the panels, which can dramatically effect the efficiency of your panels. ",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-2-0-0-0-0-0-0-0-0-0-0-2-4",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "It is suggested you can lose up to 20% of power generation over time if your panels are not cleaned regularly. This is due to dirt and grime build up, making it difficult for the panels to absorb the sunlight, thus decreasing your system's efficiency. Along with grime and dirt, shading problems from nearby tree growth is another common issue resulting in decreased panel efficiency. ",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "We recommend that the home owner check the panels quarterly for dirt, debris and shading to optimise their output. In addition to the quarterly checks you can conduct yourself, we recommend your solar professional carries out a solar service every twelve months. ",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "The system service will: ",
+                      "target": "_self",
+                      "style": "font-weight:700;color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "Inspect the integrity of the electrical components",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "text": "Inspect the seals, connections, cables, bolts and other fasteners used",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "text": "Check the mechanical integrity of conduits and verify the insulation integrity of cables installed without conduits",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "text": "Identify any signs of browning, fractures, moisture penetration and frame corrosion, and",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "text": "Clean the panels to ensure optimum production ",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "If you can identify any pending issues early, you can save yourself money on repairs and rectify any items that may get worse over time. ",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "Along with saving money, regular inspections can ensure safety of the system is upheld. As your solar system is in the weather 24 hours a day, water ingress and storms can cause issues for your electrical safety if there has been damage to your system that you are not aware of. ",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "In addition to your yearly inspections, system monitoring can assist with early identification of electrical safety issues. There are a range of monitoring options available depending on your inverter. ",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "If you are considering getting your system inspected, we are able to do this without contact so there is no concern with having this completed for you while social distancing is still playing an important role in our communities. Strict hygiene standards are being followed on all our current job sites for the health and safety of our staff and our clients.",
+                      "target": "_self",
+                      "style": "color:rgb(42, 42, 42)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-2-0-0-0-0-0-0-0-0-0-0-2-6",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Contact Airlec Australia today on ",
+                      "target": "_self",
+                      "style": "font-weight:700;color:rgb(42, 42, 42)"
+                    },
+                    {
+                      "text": "0466 320 600",
+                      "href": "tel:0466320600",
+                      "target": "_self",
+                      "style": "font-weight:700;text-decoration:none;color:rgb(36, 103, 141)"
+                    },
+                    {
+                      "text": " to learn more about servicing and monitoring to ensure your system is performing to the best of its ability! ",
+                      "target": "_self",
+                      "style": "font-weight:700;color:rgb(42, 42, 42)"
                     }
                   ]
                 }
@@ -6444,191 +6589,6 @@
                   ]
                 }
               ]
-            }
-          ]
-        },
-        {
-          "cls": "band b-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-2",
-          "objects": [
-            {
-              "type": "image",
-              "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-2-0-0-0-0-0-0-0-0-0-0-2-1-0-0-0",
-              "src": "/assets/dd3006-pixabay-solar-energy-2157212-1920_orig.jpg",
-              "alt": "solar panels"
-            }
-          ]
-        },
-        {
-          "cls": "band b-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-3",
-          "objects": [
-            {
-              "type": "text",
-              "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-2-0-0-0-0-0-0-0-0-0-0-2-3",
-              "blocks": [
-                {
-                  "tag": "h2",
-                  "runs": [
-                    {
-                      "text": "The most common problem we find when servicing systems is dust and grime build up on the panels, which can dramatically effect the efficiency of your panels. ",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "cls": "band b-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-4",
-          "objects": [
-            {
-              "type": "text",
-              "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-2-0-0-0-0-0-0-0-0-0-0-2-4",
-              "blocks": [
-                {
-                  "tag": "p",
-                  "runs": [
-                    {
-                      "text": "It is suggested you can lose up to 20% of power generation over time if your panels are not cleaned regularly. This is due to dirt and grime build up, making it difficult for the panels to absorb the sunlight, thus decreasing your system's efficiency. Along with grime and dirt, shading problems from nearby tree growth is another common issue resulting in decreased panel efficiency. ",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "We recommend that the home owner check the panels quarterly for dirt, debris and shading to optimise their output. In addition to the quarterly checks you can conduct yourself, we recommend your solar professional carries out a solar service every twelve months. ",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "The system service will: ",
-                      "target": "_self",
-                      "style": "font-weight:700;color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "Inspect the integrity of the electrical components",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "text": "Inspect the seals, connections, cables, bolts and other fasteners used",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "text": "Check the mechanical integrity of conduits and verify the insulation integrity of cables installed without conduits",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "text": "Identify any signs of browning, fractures, moisture penetration and frame corrosion, and",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "text": "Clean the panels to ensure optimum production ",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "If you can identify any pending issues early, you can save yourself money on repairs and rectify any items that may get worse over time. ",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "Along with saving money, regular inspections can ensure safety of the system is upheld. As your solar system is in the weather 24 hours a day, water ingress and storms can cause issues for your electrical safety if there has been damage to your system that you are not aware of. ",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "In addition to your yearly inspections, system monitoring can assist with early identification of electrical safety issues. There are a range of monitoring options available depending on your inverter. ",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "br": true
-                    },
-                    {
-                      "text": "If you are considering getting your system inspected, we are able to do this without contact so there is no concern with having this completed for you while social distancing is still playing an important role in our communities. Strict hygiene standards are being followed on all our current job sites for the health and safety of our staff and our clients.",
-                      "target": "_self",
-                      "style": "color:rgb(42, 42, 42)"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "cls": "band b-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-5",
-          "objects": [
-            {
-              "type": "text",
-              "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-2-0-0-0-0-0-0-0-0-0-0-2-6",
-              "blocks": [
-                {
-                  "tag": "p",
-                  "runs": [
-                    {
-                      "text": "Contact Airlec Australia today on ",
-                      "target": "_self",
-                      "style": "font-weight:700;color:rgb(42, 42, 42)"
-                    },
-                    {
-                      "text": "0466 320 600",
-                      "href": "tel:0466320600",
-                      "target": "_self",
-                      "style": "font-weight:700;text-decoration:none;color:rgb(36, 103, 141)"
-                    },
-                    {
-                      "text": " to learn more about servicing and monitoring to ensure your system is performing to the best of its ability! ",
-                      "target": "_self",
-                      "style": "font-weight:700;color:rgb(42, 42, 42)"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "cls": "band b-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-6",
-          "objects": [
-            {
-              "type": "box",
-              "cls": "o o-solarsystemnewssolarsystemservicing5checksthatwillsaveyoumoney-c-0-2-0-0-0-0-0-0-0-0-0-2-0-2-bg"
             },
             {
               "type": "text",
