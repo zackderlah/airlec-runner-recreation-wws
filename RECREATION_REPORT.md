@@ -44,7 +44,7 @@ Largest height difference: 3.2%. Worst pixel difference: 18.8% (/airlec-solar-in
 - Every link on the original exists in WWS: **136 failing** (www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/solar-commercial-bp-2-optimised_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/solar-commercial-bp-optimised_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/neil-1-1280px_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/neil-2-1280px_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/neil-3-1280px_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/affordable-quality-bathrooms-and-kitchens-2-1280px_orig.jpg /airlec-solar-installations@1440)
 - Every text block on the original is present in WWS: **8 failing** (blends energy efficiency with sophisticated streamlined desi /air-conditioning-packages@1440; blends energy efficiency with sophisticated streamlined desi /air-conditioning-packages@390; solar edge inverter with 12 year warranty standard extendabl /solar-power-packages@1440; fronius inverter with 10 year warrantyjinko high efficiency  /solar-power-packages@1440; sungrow inverter with 5 year warranty extendable to 10 years /solar-power-packages@1440; solar edge inverter with 12 year warranty standard extendabl /solar-power-packages@390)
 - Hover states match the original: pass
-- Editor view (78 page/breakpoint views): **79 hidden, 127 out of bounds** (About Will Campbell Tablet; About Will Campbell Mobile; Air Conditioning Ducted Systems Tablet; Air Conditioning Ducted Systems Mobile; Air Conditioning Evaporative Tablet); 80 sections show the editor's dark stage (transparent section on a transparent page)
+- Editor view (78 page/breakpoint views): **112 hidden, 26 out of bounds** (About Will Campbell Tablet; Air Conditioning Ducted Systems Tablet; Air Conditioning Evaporative Tablet; Air Conditioning Packages Tablet; Air Conditioning Split Systems Tablet); 80 sections show the editor's dark stage (transparent section on a transparent page)
 
 ## Settings applied to the imported draft (not yet set by the importer)
 - Page background: transparent (full-width backdrops sit at negative z and an opaque page background hides them). The editor shows its dark stage through a transparent page, so the generator also paints the page colour as the lowest backdrop object of every section.
@@ -57,3 +57,23 @@ Largest height difference: 3.2%. Worst pixel difference: 18.8% (/airlec-solar-in
 - The hamburger icon is WWS's own: set to a dark 3-bar icon at about the original size and position, but the bars are thinner.
 - Between 1024 and 1199 px WWS shows the desktop design where the original has its own layout.
 - Form submission is not wired (no endpoint).
+
+## Airlec (Weebly) specifics — seen in this run
+The "Known differences" list above is the runner's standard text; button hover states were not captured for Weebly.
+
+Defects to fix before this could replace the live site:
+- Home: the last word of the Air Conditioning card ("convenience.") is cut off; the hero phone number sits tight against the line above.
+- Footer: the email address is clipped at some widths. News sidebar: "Maintenance" is clipped.
+- Blog category pages are not in the sitemap, so they were not built and their links lead nowhere.
+- Links from some photos to their full-size image files are missing.
+- Some product links on installation pages are not clickable at 390 px.
+- Collapsed accordion text (Solar Power Products) was not captured: only the headings are there.
+
+Deliberate or platform differences:
+- The Jotform and TradeHQ forms are pictures linking to the form, not working forms.
+- Menu: "more..." is replaced by its two items; dropdown parents link to their first child page. Nav font (Adobe brandon-grotesque) is replaced.
+- The "Approved Seller" badge is shrunk to fit inside the header.
+
+Source-site issue worth raising with the client: the phone icon on the contact and news pages dials 0466 320 600; the printed number is 0472 621 860.
+
+WWS note: its import allows 90 s in total to rebuild pages, so 5 of 26 needed `runner/tools/wws-rebuild-missed.js`.
