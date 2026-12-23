@@ -10,39 +10,39 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 
 | Route | 1440px | 1280px | 768px | 390px |
 |---|---|---|---|---|
-| /about-will-campbell | 21.6% (h +34.5%) | 21.3% (h +35.6%) | 27.9% (h +55.2%) | 17.6% (h +0.8%) |
-| /air-conditioning-ducted-systems | 2.6% (h +1.5%) | 4.5% (h -0.4%) | 3.6% (h +1.4%) | 5.5% (h +2.2%) |
-| /air-conditioning-evaporative | 2.6% (h +1.5%) | 5.1% (h +1.5%) | 4.7% (h +1.5%) | 6.9% (h +2.2%) |
-| /air-conditioning-packages | 2.8% (h +1.2%) | 5% (h -1.5%) | 3.4% (h +1%) | 4.7% (h +1.5%) |
-| /air-conditioning-split-systems | 2.6% (h +1.6%) | 5.3% (h +0.1%) | 4.1% (h +1.5%) | 5.8% (h +2.3%) |
-| /airlec-solar-installations | 2.5% (h +0.5%) | 18.8% (h +2.2%) | 4.2% (h +0.6%) | 6.4% (h +1.1%) |
-| /airlec-solar-installations-126-kw-on-grid-solar-system-installed-on-family-property | 3.8% (h +1%) | 7.7% (h +0.6%) | 4.4% (h +1%) | 6.1% (h +1.7%) |
-| /airlec-solar-installations-commercial-on-grid-solar-installation-bp-on-bridge-and-mary-street | 2.3% (h +1.1%) | 7.3% (h +1%) | 4% (h +1%) | 6.2% (h +1.8%) |
-| /airlec-solar-installations-off-grid-solar-installation-mc-innerney-farming | 2.1% (h +0.7%) | 7.2% (h +1.5%) | 3.2% (h +0.7%) | 6% (h +1.2%) |
-| /airlec-solar-installations-on-grid-solar-system-affordable-quality-bathrooms-and-kitchens | 3.8% (h +1%) | 7.7% (h +0.6%) | 4.4% (h +1%) | 6% (h +1.7%) |
-| /airlec-solar-installations-on-grid-solar-system-for-commercial-turf-farm | 5.1% (h +1.1%) | 9.1% (h +2.1%) | 5.3% (h +1.2%) | 6.8% (h +2.1%) |
-| /airlec-solar-installations-on-grid-solar-system-installation-for-abt-logistics | 2% (h +1%) | 6.1% (h -2.7%) | 3.3% (h +1%) | 6% (h +1.6%) |
-| /contact | 5.5% (h +0%) | 6.6% (h -0.7%) | 2.2% (h +0%) | 2.3% (h +0%) |
-| /electrical-design | 3.1% (h +1.3%) | 6.1% (h -1.8%) | 4.1% (h +1.2%) | 6.6% (h +2%) |
-| /electrical-lighting | 3.5% (h +1.3%) | 7.6% (h +0.3%) | 3.9% (h +1.3%) | 7.1% (h +2%) |
-| /electrical-wiring | 3.4% (h +1.4%) | 8.5% (h -1.9%) | 5.5% (h +1.3%) | 7.3% (h +2.1%) |
-| / | 2.5% (h +0%) | 8.1% (h -0.6%) | 1.4% (h +0%) | 1.6% (h +0%) |
-| /off-grid-solar-systems | 1.9% (h +0.9%) | 2.6% (h -0.2%) | 3.2% (h +0.9%) | 4.6% (h +1.5%) |
-| /on-grid-solar-systems | 3.2% (h +0.7%) | 7.4% (h -0.2%) | 4.8% (h +0.7%) | 5.3% (h +1.1%) |
-| /solar-power-benefits | 3.4% (h +1.6%) | 4.1% (h +1.6%) | 4.6% (h +1.6%) | 6.1% (h +2.3%) |
-| /solar-power-packages | 2.3% (h +1.4%) | 4.7% (h -2.1%) | 2.8% (h +1.2%) | 3.9% (h +1.8%) |
-| /solar-power-products | 2.3% (h +1.6%) | 3.6% (h -0.3%) | 3.5% (h +1.6%) | 5% (h +2.7%) |
-| /solar-system-news | 37.7% (h +46.1%) | 41.5% (h +49.7%) | 41.9% (h +27.3%) | 37.1% (h +10.8%) |
-| /solar-system-news-how-to-plan-a-solar-system-for-your-new-home | 30.1% (h +50.8%) | 32.3% (h +50%) | 23.3% (h +25.8%) | 17.4% (h +9.4%) |
-| /solar-system-news-solar-system-servicing-5-checks-that-will-save-you-money | 30.5% (h +51.6%) | 32.4% (h +49.4%) | 25.3% (h +27.9%) | 18.8% (h +11%) |
-| /solar-system-news-which-solar-system-is-right-for-you | 26.8% (h +57.3%) | 28.5% (h +55.5%) | 20.3% (h +30.1%) | 16% (h +6.5%) |
+| /about-will-campbell | 3.2% (h +1.5%) | 9.6% (h +2.3%) | 7.3% (h +2.1%) | 9.5% (h +2.3%) |
+| /air-conditioning-ducted-systems | 2.6% (h +1.5%) | 4.5% (h -0.4%) | 6% (h +2.3%) | 7% (h +2.5%) |
+| /air-conditioning-evaporative | 2.6% (h +1.5%) | 5.1% (h +1.5%) | 7.8% (h +2.4%) | 8.3% (h +2.6%) |
+| /air-conditioning-packages | 2.8% (h +1.2%) | 5% (h -1.5%) | 6.1% (h +1.6%) | 7.2% (h +1.8%) |
+| /air-conditioning-split-systems | 2.6% (h +1.6%) | 5.3% (h +0.1%) | 7.2% (h +2.5%) | 8% (h +2.7%) |
+| /airlec-solar-installations | 2.5% (h +0.5%) | 18.8% (h +2.2%) | 9.5% (h +0.9%) | 10.8% (h +1.3%) |
+| /airlec-solar-installations-126-kw-on-grid-solar-system-installed-on-family-property | 3.8% (h +1%) | 7.7% (h +0.6%) | 7.4% (h +1.6%) | 8.2% (h +2%) |
+| /airlec-solar-installations-commercial-on-grid-solar-installation-bp-on-bridge-and-mary-street | 2.3% (h +1.1%) | 7.3% (h +1%) | 7.3% (h +1.6%) | 7.8% (h +2.2%) |
+| /airlec-solar-installations-off-grid-solar-installation-mc-innerney-farming | 2.1% (h +0.7%) | 7.2% (h +1.5%) | 6% (h +1.1%) | 7.2% (h +1.5%) |
+| /airlec-solar-installations-on-grid-solar-system-affordable-quality-bathrooms-and-kitchens | 3.8% (h +1%) | 7.7% (h +0.6%) | 7.1% (h +1.6%) | 7.9% (h +2%) |
+| /airlec-solar-installations-on-grid-solar-system-for-commercial-turf-farm | 5.1% (h +1.1%) | 9.1% (h +2.1%) | 8.9% (h +2%) | 9.4% (h +2.4%) |
+| /airlec-solar-installations-on-grid-solar-system-installation-for-abt-logistics | 2% (h +1%) | 6.1% (h -2.7%) | 6.7% (h +1.6%) | 8.6% (h +1.9%) |
+| /contact | 5.5% (h +0%) | 6.6% (h -0.7%) | 5.6% (h +0.4%) | 5.4% (h +0.2%) |
+| /electrical-design | 3.1% (h +1.3%) | 6.1% (h -1.8%) | 7.2% (h +1.9%) | 9.3% (h +2.3%) |
+| /electrical-lighting | 3.5% (h +1.3%) | 7.6% (h +0.3%) | 7.2% (h +2.1%) | 9.2% (h +2.4%) |
+| /electrical-wiring | 3.4% (h +1.4%) | 8.5% (h -1.9%) | 8.3% (h +2.1%) | 9.4% (h +2.5%) |
+| / | 2.5% (h +0%) | 8.1% (h -0.6%) | 5.2% (h +0.4%) | 5.8% (h +0.2%) |
+| /off-grid-solar-systems | 1.9% (h +0.9%) | 2.6% (h -0.2%) | 4.9% (h +1.4%) | 6.1% (h +1.8%) |
+| /on-grid-solar-systems | 3.2% (h +0.7%) | 7.4% (h -0.2%) | 7.5% (h +1.1%) | 7.3% (h +1.3%) |
+| /solar-power-benefits | 3.4% (h +1.6%) | 4.1% (h +1.6%) | 6.9% (h +2.6%) | 7.5% (h +2.7%) |
+| /solar-power-packages | 2.3% (h +1.4%) | 4.7% (h -2.1%) | 5.8% (h +1.9%) | 6.6% (h +2.1%) |
+| /solar-power-products | 2.3% (h +1.6%) | 3.6% (h -0.3%) | 7.2% (h +2.7%) | 7.9% (h +3.2%) |
+| /solar-system-news | 1.5% (h +0.6%) | 15% (h +3.1%) | 8.1% (h +1.2%) | 9.3% (h +1.9%) |
+| /solar-system-news-how-to-plan-a-solar-system-for-your-new-home | 2.1% (h +0.8%) | 7% (h +0.3%) | 6.2% (h +1.2%) | 7.8% (h +1.7%) |
+| /solar-system-news-solar-system-servicing-5-checks-that-will-save-you-money | 2.3% (h +0.7%) | 5.5% (h -0.7%) | 5.7% (h +1.2%) | 7.3% (h +1.7%) |
+| /solar-system-news-which-solar-system-is-right-for-you | 2.3% (h +0.7%) | 8.1% (h -0.5%) | 6.7% (h +1.1%) | 7.5% (h +1.5%) |
 
-Largest height difference: 57.3%. Worst pixel difference: 41.9% (/solar-system-news at 768px).
+Largest height difference: 3.2%. Worst pixel difference: 18.8% (/airlec-solar-installations at 1280px).
 
 ## Checks beyond pixels
-- Every link and button clickable over its box and its text, with the pointer cursor; menu items navigate: **13 failing** (On Grid Solar System - Affordable Qualit not clickable /airlec-solar-installations@390; https://www.fronius.com/en-au/australia/ not clickable /airlec-solar-installations-126-kw-on-grid-solar-system-installed-on-family-property@390; https://www.solaredge.com/aus/products/p not clickable /airlec-solar-installations-commercial-on-grid-solar-installation-bp-on-bridge-and-mary-street@390; https://www.winaico.com.au/products/wst- not clickable /airlec-solar-installations-off-grid-solar-installation-mc-innerney-farming@390; On Grid Solar System - Affordable Qualit not clickable /airlec-solar-installations-on-grid-solar-system-affordable-quality-bathrooms-and-kitchens@390; https://www.lgenergy.com.au/products/sol not clickable /airlec-solar-installations-on-grid-solar-system-affordable-quality-bathrooms-and-kitchens@390)
-- Every link on the original exists in WWS: **148 failing** (www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/solar-commercial-bp-2-optimised_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/solar-commercial-bp-optimised_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/neil-1-1280px_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/neil-2-1280px_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/neil-3-1280px_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/affordable-quality-bathrooms-and-kitchens-2-1280px_orig.jpg /airlec-solar-installations@1440)
-- Every text block on the original is present in WWS: **326 failing** (help energy pty ltd t a airlec australiaabn 24623483689 /about-will-campbell@1440; electrical licence 147095contracting licence 84644phone 0472 /about-will-campbell@1440; arc tick l089479ref trading au46199solar accreditation austr /about-will-campbell@1440; solar panelssolar power inverterssolar power monitoringsolar /about-will-campbell@1440; split systemsevaporative systemsducted systems /about-will-campbell@1440; electrical wiringswitchboardselectrical design /about-will-campbell@1440)
+- Every link and button clickable over its box and its text, with the pointer cursor; menu items navigate: **17 failing** (On Grid Solar System - Affordable Qualit not clickable /airlec-solar-installations@390; https://www.fronius.com/en-au/australia/ not clickable /airlec-solar-installations-126-kw-on-grid-solar-system-installed-on-family-property@390; https://www.solaredge.com/aus/products/p not clickable /airlec-solar-installations-commercial-on-grid-solar-installation-bp-on-bridge-and-mary-street@390; https://www.winaico.com.au/products/wst- not clickable /airlec-solar-installations-off-grid-solar-installation-mc-innerney-farming@390; On Grid Solar System - Affordable Qualit not clickable /airlec-solar-installations-on-grid-solar-system-affordable-quality-bathrooms-and-kitchens@390; https://www.lgenergy.com.au/products/sol not clickable /airlec-solar-installations-on-grid-solar-system-affordable-quality-bathrooms-and-kitchens@390)
+- Every link on the original exists in WWS: **136 failing** (www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/solar-commercial-bp-2-optimised_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/solar-commercial-bp-optimised_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/neil-1-1280px_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/neil-2-1280px_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/neil-3-1280px_orig.jpg /airlec-solar-installations@1440; www.airlecaustralia.com.au/uploads/1/1/5/6/115632835/affordable-quality-bathrooms-and-kitchens-2-1280px_orig.jpg /airlec-solar-installations@1440)
+- Every text block on the original is present in WWS: **8 failing** (blends energy efficiency with sophisticated streamlined desi /air-conditioning-packages@1440; blends energy efficiency with sophisticated streamlined desi /air-conditioning-packages@390; solar edge inverter with 12 year warranty standard extendabl /solar-power-packages@1440; fronius inverter with 10 year warrantyjinko high efficiency  /solar-power-packages@1440; sungrow inverter with 5 year warranty extendable to 10 years /solar-power-packages@1440; solar edge inverter with 12 year warranty standard extendabl /solar-power-packages@390)
 - Hover states match the original: pass
 - Editor view (78 page/breakpoint views): **79 hidden, 127 out of bounds** (About Will Campbell Tablet; About Will Campbell Mobile; Air Conditioning Ducted Systems Tablet; Air Conditioning Ducted Systems Mobile; Air Conditioning Evaporative Tablet); 80 sections show the editor's dark stage (transparent section on a transparent page)
 
